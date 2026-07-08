@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Store Ledger</string>
+    <string name="offline_title">No Connection</string>
+    <string name="offline_message">Couldn\'t reach the Store Ledger server. Check your internet or Wi-Fi connection and try again.</string>
+    <string name="retry">Retry</string>
+</resources>

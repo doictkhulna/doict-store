@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  By default Android blocks plain HTTP. Your XAMPP server during development
+  is usually plain HTTP (http://10.0.2.2/... on the emulator, or your PC's
+  LAN IP on a physical device), so cleartext is allowed for those local
+  addresses below.
+
+  Once your site is live on a real domain with HTTPS, remove the
+  <domain-config> block below (or narrow it) — HTTPS traffic is always
+  allowed regardless of this file.
+-->
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">10.0.2.2</domain>
+        <domain includeSubdomains="true">localhost</domain>
+        <!-- Add your PC's LAN IP here for testing on a physical device, e.g.: -->
+        <!-- <domain includeSubdomains="true">192.168.1.100</domain> -->
+    </domain-config>
+</network-security-config>

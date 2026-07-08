@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#F7F4EC</color>
+    <color name="paper_panel">#FCFAF4</color>
+    <color name="ledger_blue">#2C3E5C</color>
+    <color name="ledger_blue_deep">#1D2B41</color>
+    <color name="stamp_red">#A13D2D</color>
+    <color name="stock_green">#3E6B4F</color>
+    <color name="brass">#A9822F</color>
+    <color name="ink">#211F1B</color>
+    <color name="ink_muted">#726C5D</color>
+    <color name="line">#DAD2BC</color>
+
+    <color name="ic_launcher_background">#2C3E5C</color>
+</resources>

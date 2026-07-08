@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.StoreLedger" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ledger_blue</item>
+        <item name="colorPrimaryDark">@color/ledger_blue_deep</item>
+        <item name="colorAccent">@color/brass</item>
+        <item name="android:statusBarColor">@color/ledger_blue_deep</item>
+        <item name="android:windowBackground">@drawable/launch_background</item>
+        <item name="android:navigationBarColor" tools:targetApi="lollipop">@color/ledger_blue_deep</item>
+    </style>
+
+</resources>
